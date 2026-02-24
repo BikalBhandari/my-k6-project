@@ -1,0 +1,4 @@
+
+
+To execute: K6_BROWSER_HEADLESS=false k6 run browser-test.js
+k6 run rfi-test.js

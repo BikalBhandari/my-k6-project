@@ -1,0 +1,12 @@
+{
+  "name": {
+    "first_name_prefix": "embtest",
+    "last_name_prefix": "embtest"
+  },
+  "email": {
+    "domain": "@gmail.com"
+  },
+  "phone": {
+    "area_code": "661"
+  }
+}
